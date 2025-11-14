@@ -49,7 +49,7 @@ helm install --create-namespace --namespace pvc-autoresizer pvc-autoresizer pvc-
 
 See the Chart [README.md](./charts/pvc-autoresizer/README.md) for detailed documentation on the Helm Chart.
 
-For instructions on installing on OpenShift refer to the doc [openshift_monitoring.md](./docs/openshift_monitoring.md).
+For detailed instructions on connected to Prometheus secure with TLS certificate and a bearer token refer to the doc [prometheus_secure.md](./docs/prometheus_secure.md).
 
 ### How to use
 
